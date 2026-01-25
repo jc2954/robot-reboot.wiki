@@ -1,1 +1,4 @@
-Welcome to the robot-reboot wiki!
+## Week one
+
+[Try command line](https://learnpythonthehardway.org/book/appendixa.html)
+
