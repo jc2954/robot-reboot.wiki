@@ -9,5 +9,5 @@ pushd, popd, less, cat, xargs, find, grep, aprops, export
 more, type, forfiles, dir -r, select-string, help, help-crt, set, runas
 
 **More command**
-cut, tr, wc, curl ~adsf$ more robot.txt | cut -d ' ' -f 2 >> robot2.txt
+cut, tr, wc, curl - ~adsf$ more robot.txt | cut -d ' ' -f 2 >> robot2.txt
 
