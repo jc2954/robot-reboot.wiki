@@ -2,3 +2,9 @@
 
 [Try command line](https://learnpythonthehardway.org/book/appendixa.html)
 
+**Linux/Mac**
+pushd, popd, less, cat, xargs, find, grep, aprops, export
+
+**Powershell**
+more, type, forfiles, dir -r, select-string, help, help-crt, set, runas
+
