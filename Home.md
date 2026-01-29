@@ -124,6 +124,10 @@ usage: flite TEXT/FILE [WAVEFILE]
 **SSML**  
 Speech Synthesis Markup Language (SSML) is an XML-based markup language used to control text-to-speech (TTS) output, allowing developers to fine-tune voice, pitch, rate, volume, and pronunciation for more natural, engaging, and conversational audio. It is widely used in voice apps for [Google Assistant](https://developers.google.com/assistant/df-asdk/ssml), Amazon Alexa, and Azure services.
 
+**Pulseaudio**  
+
+PulseAudio is a networked sound server for Linux and POSIX systems that acts as a middleware layer between applications and hardware (like ALSA) to manage audio streams. It enables advanced features like per-application volume control, software mixing, and network audio streaming. It is generally installed by default on most modern Linux distributions. 
+
 
 
 
