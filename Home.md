@@ -16,7 +16,7 @@ more, type, forfiles, dir -r, select-string, help, help-crt, set, runas
 **More command**
 cut, tr, wc, curl, sort - ~adsf$ more robot.txt | cut -d ' ' -f 2 >> robot2.txt
 
-Make flite work on WSL:
+## Make flite work on WSL:
 
 Found out my Ubuntu is installed as WSL 1. WSL 2 has built in WSLg (Windows Subsystem for Linux GUI), which has a built-in audio server and requires zero manual IP configuration.
 
@@ -77,6 +77,18 @@ Piping Raw Data: Programs like flite often output "raw" audio (just a stream of 
 Universal: Almost every Linux script written in the last 20 years uses aplay.  
 The Best of Both Worlds  
 Since you’ve confirmed paplay works and we’ve fixed the ALSA bridge, you can now use whichever is more convenient. If you want to keep using flite with a pipe, sticking with aplay is easiest because it handles the raw format perfectly.
+
+**What is Flite**  
+https://www.cs.cmu.edu/~awb/papers/ISCA01/flite.pdf  
+It is from Festival Speech Synthesis System but improved from c++ to C and smaller code/data size
+
+
+
+
+
+
+
+
 
 
 
