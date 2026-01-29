@@ -120,6 +120,9 @@ usage: flite TEXT/FILE [WAVEFILE]
   -voicedump FILENAME Dump selected (cg) voice to FILENAME  
   -v          Verbose mode`  
 
+**SSML**  
+Speech Synthesis Markup Language (SSML) is an XML-based markup language used to control text-to-speech (TTS) output, allowing developers to fine-tune voice, pitch, rate, volume, and pronunciation for more natural, engaging, and conversational audio. It is widely used in voice apps for [Google Assistant](https://developers.google.com/assistant/df-asdk/ssml), Amazon Alexa, and Azure services.
+
 
 
 
