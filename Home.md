@@ -80,6 +80,7 @@ Since you’ve confirmed paplay works and we’ve fixed the ALSA bridge, you can
 
 **What is Flite**  
 https://www.cs.cmu.edu/~awb/papers/ISCA01/flite.pdf  
+http://cmuflite.org/  
 It is from Festival Speech Synthesis System but improved from c++ to C and smaller code/data size
 
 
