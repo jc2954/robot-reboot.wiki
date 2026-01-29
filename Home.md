@@ -40,7 +40,7 @@ Since you confirmed PulseAudio (paplay) works, just need to tell ALSA to use Pul
 sudo apt update && sudo apt install libasound2-plugins -y  
 nano ~/.asoundrc  
 
-`text
+`
 pcm.!default {
     type pulse
     fallback "sysdefault"
