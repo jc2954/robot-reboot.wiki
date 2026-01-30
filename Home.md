@@ -128,6 +128,17 @@ Speech Synthesis Markup Language (SSML) is an XML-based markup language used to 
 
 PulseAudio is a networked sound server for Linux and POSIX systems that acts as a middleware layer between applications and hardware (like ALSA) to manage audio streams. It enables advanced features like per-application volume control, software mixing, and network audio streaming. It is generally installed by default on most modern Linux distributions. 
 
+### Run node.js
+
+echo 'this is the third hello world' >> test.txt | node tts_flite.js test.txt
+
+**process.argv[]**  
+Array Structure  
+The array typically follows this standard structure:   
+Index 0: The absolute path to the Node.js executable.  
+Index 1: The path to the JavaScript file being executed.  
+Index 2 and beyond: Any additional user-provided arguments.   
+
 
 
 
