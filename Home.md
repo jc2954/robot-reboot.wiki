@@ -146,6 +146,9 @@ Index 0: The absolute path to the Node.js executable.
 Index 1: The path to the JavaScript file being executed.  
 Index 2 and beyond: Any additional user-provided arguments.   
 
+tts_labs.js read text as second parameter : node tts_labs.js "test test"
+tts_labs_file.js read files including ssml: node tts_labs_file.js watson.xml
+
 
 
 
