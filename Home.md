@@ -149,6 +149,9 @@ Index 2 and beyond: Any additional user-provided arguments.
 tts_labs.js read text as second parameter : node tts_labs.js "test test"
 tts_labs_file.js read files including ssml: node tts_labs_file.js watson.xml
 
+### Run Python
+python3 tts_flite.py 'test this python'
+
 
 
 
