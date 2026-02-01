@@ -16,6 +16,8 @@ more, type, forfiles, dir -r, select-string, help, help-crt, set, runas
 **More command**
 cut, tr, wc, curl, sort - ~adsf$ more robot.txt | cut -d ' ' -f 2 >> robot2.txt
 
+## Week 2
+
 ### Make flite work on WSL
 
 Found out my Ubuntu is installed as WSL 1. WSL 2 has built in WSLg (Windows Subsystem for Linux GUI), which has a built-in audio server and requires zero manual IP configuration.
