@@ -153,6 +153,18 @@ tts_labs_file.js read files including ssml: node tts_labs_file.js watson.xml
 
 ### Run Python
 python3 tts_flite.py 'test this python'
+### Start Python webserver 
+python3 -m http.server
+http://localhost:8000
+
+## Week 3
+
+A s**peech synthesis engine**, often called a Text-to-Speech (TTS) engine, is a software system that converts written text into spoken audio. These engines are the core technology behind virtual assistants like Siri and Alexa, as well as accessibility tools for the visually impaired. 
+Core Components
+Modern engines typically consist of two main parts: 
+**Front-End (Text Analysis)**: Normalizes raw text (e.g., converting "$10" to "ten dollars") and breaks it into phonetic transcriptions (phonemes).  
+**Back-End (Waveform Generation)**: Converts those phonemes into actual sound waves. This is where the specific "voice" is created using various synthesis methods.   
+
 
 
 
