@@ -165,17 +165,12 @@ Modern engines typically consist of two main parts:
 **Front-End (Text Analysis)**: Normalizes raw text (e.g., converting "$10" to "ten dollars") and breaks it into phonetic transcriptions (phonemes).  
 **Back-End (Waveform Generation)**: Converts those phonemes into actual sound waves. This is where the specific "voice" is created using various synthesis methods.   
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+https://webaudio.github.io/web-speech-api/
+<pre>
+              Linguistic ______________________________Interaction Design  
+                         \                             /  
+   Speech Recognition     \           Voice           /  
+    STT, TTS               \                         / 
+   Speech Synthesis         \                       /  
+                             \                     /  
+</pre>
