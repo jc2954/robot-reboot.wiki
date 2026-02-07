@@ -174,3 +174,6 @@ https://webaudio.github.io/web-speech-api/
    Speech Synthesis         \                       /  
                              \                     /  
 </pre>
+
+Birthday card music: FT66T (door bell), 6T66T, BT66 IC sound chip
+[How chips are made](https://youtu.be/IkRXpFIRUl4)
