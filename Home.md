@@ -174,6 +174,8 @@ https://webaudio.github.io/web-speech-api/
    Speech Synthesis         \                       /  
                              \                     /  
 </pre>
+
+http://localhost:8000/02_STT/html/color-table/
 <img width="1062" height="887" alt="image" src="https://github.com/user-attachments/assets/cac23f94-c30f-4463-8464-12dd0aa66554" />
 
 
