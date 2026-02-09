@@ -181,3 +181,13 @@ http://localhost:8000/02_STT/html/color-table/
 
 Birthday card music: FT66T (door bell), 6T66T, BT66 IC sound chip
 [How chips are made](https://youtu.be/IkRXpFIRUl4)
+
+**ElevenLab Speech to Text**
+1. Tried ElevenAPI Create Transcript API (02_STT stt_lab.js)
+`var command = util.format(
+  'curl -s -X POST "https://api.elevenlabs.io/v1/speech-to-text?enable_logging=true" -H "xi-api-key: %s" -F "file=%s" -F "model_id=scribe_v1" | grep "text" > text.xml', 
+  APIkey, 
+  data
+);`
+2. Create curl string and receive xml (text.xml)
+3. Use tts_flit.js read out text.xml 
