@@ -206,6 +206,9 @@ setInterval and clearInverval to control the response - change the interval timi
 socket.io to talk to browser (client)  
 serialport to talk to hardware  
 also use express to have easier socket.io attach to web server - web server port is important  
+to check the passage of socket.emit status, F12 to network  
+
+3. 
 
 
 
