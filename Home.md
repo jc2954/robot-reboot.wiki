@@ -202,7 +202,7 @@ The project is to create a bot stick driven by Servo Motor to move up and down a
 use Web APIs SpeechRecognitin || webkitspeechRecognition for command intaking and SpeechSynthesis to output responses  
 setInterval and clearInverval to control the response - change the interval timing to avoid listen to itself  
 
-2. Node.js server serves as bridge
+2. Node.js server serves as bridge  
 socket.io to talk to browser (client)  
 serialport to talk to hardware  
 also use express to have easier socket.io attach to web server - web server port is important  
