@@ -191,3 +191,12 @@ Birthday card music: FT66T (door bell), 6T66T, BT66 IC sound chip
 );`
 2. Create curl string and receive xml (text.xml)
 3. Use tts_flit.js read out text.xml 
+
+## Week 4
+
+### The Future-BOT:
+
+Want to create a bot stick driven by Servo Motor to move up and down according to verbal commands through nodejs. The bot has impatient personality but provide feedback responsive.
+
+ 
+ 
