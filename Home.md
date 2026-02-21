@@ -213,6 +213,8 @@ to check the passage of socket.emit status, F12 to network
 4. Change rotation motion to linear motion  
 https://www.blinklearning.com/coursePlayer/clases2.php?idclase=54657489&idcurso=989949  
 <img width="1024" height="331" alt="image" src="https://github.com/user-attachments/assets/e5f3c5c1-0033-456c-9c68-24a8caef8b61" />
+4 bar rotation motion to linear motion  
+<img width="850" height="475" alt="image" src="https://github.com/user-attachments/assets/d974b9a9-f876-4764-90c3-05d376e77388" />
 
 
 
