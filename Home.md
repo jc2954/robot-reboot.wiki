@@ -208,7 +208,14 @@ serialport to talk to hardware
 also use express to have easier socket.io attach to web server - web server port is important  
 to check the passage of socket.emit status, F12 to network  
 
-3. 
+3. Arduino IDE receives signal  
+
+4. Change rotation motion to linear motion  
+https://www.blinklearning.com/coursePlayer/clases2.php?idclase=54657489&idcurso=989949  
+<img width="1024" height="331" alt="image" src="https://github.com/user-attachments/assets/e5f3c5c1-0033-456c-9c68-24a8caef8b61" />
+
+
+
 
 
 
