@@ -196,7 +196,8 @@ Birthday card music: FT66T (door bell), 6T66T, BT66 IC sound chip
 
 ### The Future-BOT:
 
-The project is to create a bot stick driven by Servo Motor to move up and down according to verbal commands through nodejs. The bot is impatient and likes to provide feedback.
+The project is to create a bot stick driven by Servo Motor to move up and down according to verbal commands through nodejs. The bot is impatient and likes to provide feedback.  
+
 1. Voice interface: Web Browser  
 use Web APIs SpeechRecognitin || webkitspeechRecognition for command intaking and SpeechSynthesis to output responses  
 setInterval and clearInverval to control the response - change the interval timing to avoid listen to itself  
