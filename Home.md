@@ -209,6 +209,17 @@ also use express to have easier socket.io attach to web server - web server port
 to check the passage of socket.emit status, F12 to network  
 
 3. Arduino IDE receives signal  
+Since the serial port is used by Arduino, serial monitor will not work. Need help from console
+`const parser = arduinoPort.pipe(new ReadlineParser({ delimiter: '\r\n' }));
+
+// THIS REPLACES YOUR SERIAL MONITOR
+parser.on('data', (data) => {
+    console.log('--- ARDUINO PRINTLN: ' + data);
+});`  
+socket.on('message_to_arduino', (data) => { -- is emit listen  
+
+Arduino  receives  'U' and '\n'  -- so need to eliminate if (incomingChar == '\n' || incomingChar == '\r') return;  
+
 
 4. Change rotation motion to linear motion  
 https://www.blinklearning.com/coursePlayer/clases2.php?idclase=54657489&idcurso=989949  
