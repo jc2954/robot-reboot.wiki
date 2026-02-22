@@ -208,7 +208,7 @@ serialport to talk to hardware
 also use express to have easier socket.io attach to web server - web server port is important  
 to check the passage of socket.emit status, F12 to network  
 
-3. Arduino IDE receives signal  
+3. Arduino IDE receives signal    
 Since the serial port is used by Arduino, serial monitor will not work. Need help from console
 `const parser = arduinoPort.pipe(new ReadlineParser({ delimiter: '\r\n' }));
 
