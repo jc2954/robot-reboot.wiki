@@ -220,6 +220,7 @@ socket.on('message_to_arduino', (data) => { -- is emit listen
 
 Arduino  receives  'U' and '\n'  -- so need to eliminate if (incomingChar == '\n' || incomingChar == '\r') return;  
 
+[Video](https://youtube.com/shorts/-CLVDh-DX28?feature=share)
 
 4. Change rotation motion to linear motion  
 https://www.blinklearning.com/coursePlayer/clases2.php?idclase=54657489&idcurso=989949  
