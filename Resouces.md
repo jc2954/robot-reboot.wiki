@@ -39,3 +39,7 @@ https://www.sparkfun.com/sparkfun-red-vision-kit-for-redboard.html
 
 OpenMV
 https://openmv.io/
+
+Raspberry Pi
+[Setting Up A Raspberry Pi by Tom](https://itp.nyu.edu/networks/tutorials/setting-up-a-raspberry-pi/)
+[Raspberry Pi - Adafruit Learning](https://learn.adafruit.com/category/raspberry-pi)
