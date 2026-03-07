@@ -252,16 +252,16 @@ Use nodejs serialport package to transfer data to Arduino
 
 Use cardboard box to conceal the electronic parts but not computer itself. Need improvement on concealing web interface. Raspberry Pi should be used to have an interface. Should use fluffy material
 
-The robot should have "X" - something that makes it different from others (Personality, Aesthetics, Quirkiness, etc).
-Thought Starters:
+_**The robot should have "X" - something that makes it different from others (Personality, Aesthetics, Quirkiness, etc).**_
+_**Thought Starters:**_
 
-Can the user perceive the level of intelligence in the robot?  
+**Can the user perceive the level of intelligence in the robot?  **
 Fake an interactive feedback perceive   
 
-How does the environment affect the robot's behaviors.  
+**How does the environment affect the robot's behaviors. ** 
 The joints position and pully distance affect the robot fly behavior  
 
-How does the implemented technology enhance or constrain the robot interactions?  
+**How does the implemented technology enhance or constrain the robot interactions?  **
 
 
 
