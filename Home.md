@@ -228,6 +228,41 @@ https://www.blinklearning.com/coursePlayer/clases2.php?idclase=54657489&idcurso=
 4 bar rotation motion to linear motion  
 <img width="850" height="475" alt="image" src="https://github.com/user-attachments/assets/d974b9a9-f876-4764-90c3-05d376e77388" />
 
+## Final Project: Wings 
+
+### Constraints:
+
+**The robot must perform a task while presenting some level of autonomy.**  
+
+The robot tilts up and down according to verbal command 
+
+**The robot should be able to sense its environment and react accordingly.**  
+The robot senses the human language 
+
+**The robot should present some kind of interface that allows humans to interact with.**  
+The current interface is the web interface and a click to avoid the machine keeping on listening
+
+**Either the INPUT or OUTPUT of your robot should implement some use of Physical-Computing or Electronics.**  
+![alt]
+<img width="582" height="483" alt="Scheme-it-export-New-Project-2026-03-06-10-20" src="https://github.com/user-attachments/assets/b6e362b9-a03e-4dc2-a0c5-a24a7a42bc26" />
+(url)
+Use nodejs serialport package to transfer data to Arduino 
+
+**Electronics / Computer should be concealed.**  
+
+Use cardboard box to conceal the electronic parts but not computer itself. Need improvement on concealing web interface. Raspberry Pi should be used to have an interface. Should use fluffy material
+
+The robot should have "X" - something that makes it different from others (Personality, Aesthetics, Quirkiness, etc).
+Thought Starters:
+
+Can the user perceive the level of intelligence in the robot?  
+Fake an interactive feedback perceive   
+
+How does the environment affect the robot's behaviors.  
+The joints position and pully distance affect the robot fly behavior  
+
+How does the implemented technology enhance or constrain the robot interactions?  
+
 
 
 
