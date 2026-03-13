@@ -263,6 +263,11 @@ The joints position and pully distance affect the robot fly behavior
 
 **How does the implemented technology enhance or constrain the robot interactions?  **  
 
+### Feedback from Professor
+1 Cardboard is a meaningful way to make things not only prototyping  
+2. Can create all different interesting animals with the string wires  
+3. Voice interface needs improvement to interactive with physical bot  
+4. Raspberry Pi is good to try but may not be the only solution to cancel the machine look. PC can be used but should find a way to hide  
 
 
 
